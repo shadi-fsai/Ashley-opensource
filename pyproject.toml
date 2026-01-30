@@ -1,0 +1,45 @@
+[project]
+name = "ashley-by-fortusight"
+version = "1.0.0"
+description = "AI-powered Substack blog generator by Fortusight - Transform institutional-quality stock research into compelling investment narratives"
+readme = "README.md"
+requires-python = ">=3.13"
+license = {text = "MIT"}
+authors = [
+    {name = "Fortusight", email = "shadi@fortusight.ai"}
+]
+keywords = ["substack", "blog", "ai", "openai", "stock-research", "investing", "fortusight", "content-generation"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+
+[project.urls]
+Homepage = "https://fortusight.ai"
+App = "https://fortusight.ai/app"
+Repository = "https://github.com/fortusight/ashley"
+Documentation = "https://github.com/fortusight/ashley#readme"
+
+dependencies = [
+    "firebase-admin>=7.0.0",
+    "httpx>=0.27.0",
+    "kaleido>=1.2.0",
+    "openai>=1.101.0",
+    "pandas>=2.0.0",
+    "plotly>=6.5.2",
+    "python-dotenv>=1.0.0",
+    "streamlit>=1.48.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "ruff>=0.1.0",
+]
+
+[project.scripts]
+ashley = "substack_generator:main"
